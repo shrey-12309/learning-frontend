@@ -124,3 +124,28 @@ nav {
         }
     }
 }
+
+.card {
+    margin-top: 20px;
+    width: 12rem;
+    height: 15rem;
+    background-image: url("../../assets/images/ceo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    .card-above {
+        position: absolute;
+        width: 50%;
+        height: 25%;
+        background-color: v.$primary-color;
+        top: 30rem;
+        left: 9rem;
+        font-size: x-small;
+
+        h4 {
+            text-align: center;
+            padding-top: 5px;
+        }
+    }
+}
