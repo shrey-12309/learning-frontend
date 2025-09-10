@@ -1,0 +1,126 @@
+@use "../scss/variables/variables.scss" as v;
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+nav {
+    height: 40px;
+    background-color: rgba(0, 26, 255, 0.17);
+    display: flex;
+    justify-content: space-between;
+
+    .navbar {
+        display: flex;
+        align-items: center;
+
+        img {
+            height: 0.7rem;
+            padding-left: 10px;
+        }
+    }
+
+    ul {
+        display: flex;
+        justify-content: space-around;
+
+        li {
+            list-style: none;
+            font-size: x-small;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-right: 10px;
+        }
+    }
+}
+
+.header {
+    background-image: url("../../assets/images/bg.jpg");
+    background-size: cover;
+    // object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+
+    h2 {
+        width: 55%;
+        padding-left: 10px;
+        font-family: "Work Sans", sans-serif;
+        font-style: normal;
+        font-weight: 600;
+    }
+
+    .feature-project {
+        position: absolute;
+        top: 10.9rem;
+        left: 9rem;
+        background-color: v.$primary-color;
+        height: 10.5%;
+        width: 40%;
+
+        h4 {
+            color: white;
+            font-size: x-small;
+            font-family: "Work Sans", sans-serif;
+            text-align: center;
+            padding: 5px 0px 7px 0px;
+        }
+
+        p {
+            color: white;
+            font-size: x-small;
+            font-family: "Work Sans", sans-serif;
+            padding: 0px 3px 4px 9px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: space-around;
+            background-color: black;
+            height: 1rem;
+            color: white;
+            font-size: xx-small;
+            padding-top: 2px;
+            font-family: "Work Sans", sans-serif;
+        }
+    }
+}
+
+.reputation-container {
+    height: 30vh;
+
+    h3 {
+        text-align: center;
+        font-family: "Work Sans", sans-serif;
+        font-weight: bold;
+        padding: 15px 0px 15px 0px;
+    }
+
+    .reputation-container-boxes {
+        display: flex;
+        justify-content: center;
+        font-family: "Work Sans", sans-serif;
+        font-size: x-small;
+
+        h4 {
+            padding-bottom: 5px;
+        }
+
+        .reputation-container-inner-boxes {
+            width: 30%;
+            padding: 5px 5px 5px 5px;
+            border: 1px solid grey;
+            margin-right: 6px;
+
+            span {
+                font-size: large;
+            }
+        }
+    }
+}
