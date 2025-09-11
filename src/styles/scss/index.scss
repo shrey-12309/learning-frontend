@@ -34,7 +34,7 @@ nav {
         height: 2rem;
     }
 
-    img:focus+ul {
+    .hamburger:focus+ul {
         display: block;
         position: absolute;
         left: 15rem;
@@ -71,65 +71,117 @@ nav {
 .header {
     background-image: url("../../assets/images/bg.jpg");
     background-size: cover;
-    // object-fit: cover;
     background-repeat: no-repeat;
     background-position: center center;
     height: 40vh;
-    // display: flex;
-    // align-items: center;
+    display: flex;
+    // flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0.3rem;
+    text-align: center;
+
 
     h2 {
-        width: 50%;
-        padding-left: 10px;
         font-family: "Work Sans", sans-serif;
+        font-size: 1.2rem;
         font-style: normal;
         font-weight: 600;
-        padding-top: 40px;
+        color: black;
+        // margin-bottom: 1rem;
+        // max-width: 40%;
+        // padding-bottom: 1.9rem;
+        padding-left: 10px;
     }
 
-    .feature-project {
-        // position: absolute;
-        // top: 10.9rem;
-        // left: 9rem;
-        align-self: flex-end;
-        // margin-bottom: 9px;
-        margin: 11px 25px 0px 35px;
+    .feature-project-in {
+        display: none;
+
         background-color: v.$primary-color;
-        height: 30%;
-        width: 80%;
+        // height: 45%;
+        width: 30%;
+        max-width: 450px;
+        color: #F6F8F7;
+        // padding: 1rem;
+        padding-top: 1rem;
+        align-self: flex-end;
+        margin-right: 30px;
 
         h4 {
-            color: white;
-            font-size: x-small;
             font-family: "Work Sans", sans-serif;
-            text-align: center;
-            padding: 5px 0px 7px 0px;
+            font-size: small;
+            margin-bottom: 0.5rem;
+            font-weight: 200px;
         }
 
         p {
-            color: white;
-            font-size: x-small;
             font-family: "Work Sans", sans-serif;
+            font-size: small;
+            margin-bottom: 0.5rem;
             text-align: center;
-            padding: 0px 60px 2px 60px;
-            // padding-bottom: 9px;
+            font-weight: 200px;
         }
 
+
         .buttons {
+            width: 100%;
             display: flex;
-            justify-content: space-around;
+            justify-content: space-between;
             background-color: black;
-            height: 1rem;
+            // height: 1rem;
             color: white;
-            font-size: xx-small;
-            padding-top: 2px;
+            font-size: x-small;
+            padding: 0.5rem;
+            // margin-top: 0.2rem;
             font-family: "Work Sans", sans-serif;
         }
     }
 }
 
+.feature-project-out {
+
+    background-color: v.$primary-color;
+    // height: 45%;
+    width: 100%;
+    max-width: 450px;
+    color: #F6F8F7;
+    // padding: 1rem;
+    padding-top: 1rem;
+
+    h4 {
+        font-family: "Work Sans", sans-serif;
+        font-size: small;
+        margin-bottom: 0.5rem;
+        text-align: center;
+        font-weight: 200px;
+    }
+
+    p {
+        font-family: "Work Sans", sans-serif;
+        font-size: small;
+        margin-bottom: 0.5rem;
+        text-align: center;
+        font-weight: 200px;
+    }
+
+
+    .buttons {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        background-color: black;
+        // height: 1rem;
+        color: white;
+        font-size: x-small;
+        padding: 0.5rem;
+        // margin-top: 0.2rem;
+        font-family: "Work Sans", sans-serif;
+    }
+}
+
+
 .reputation-container {
-    height: 30vh;
+    height: 85vh;
 
 
     h3 {
@@ -155,10 +207,11 @@ nav {
         }
 
         .reputation-container-inner-boxes {
-            width: 45%;
+            width: 50%;
             padding: 5px 5px 5px 5px;
             border: 1px solid grey;
             margin-bottom: 16px;
+            height: 20vh;
 
             img {
                 height: 1.4rem;
@@ -167,17 +220,60 @@ nav {
     }
 }
 
+.card-in {
+    display: flex;
+    justify-content: center;
+
+    .about-show {
+        display: block;
+        width: 80%;
+        margin-bottom: 2rem;
+        height: 35%;
+        background-color: v.$primary-color;
+        font-size: 5px;
+        font-family: "Work Sans", sans-serif;
+        color: white;
+        font-weight: 150;
+
+        h4 {
+            text-align: left;
+            padding: 15px 0px 15px 15px;
+            font-size: 7.5px;
+
+        }
+
+        .para {
+            padding-bottom: 8px;
+            padding-left: 15px;
+            padding-right: 10px;
+        }
+
+        .button-down {
+            text-align: left;
+            margin-left: 15px;
+            margin-top: 3px;
+            border: 1px solid white;
+            background-color: white;
+            color: black;
+            width: 4rem;
+            padding: 2px 2px 2px 2px;
+            font-size: 5px;
+        }
+    }
+}
+
 .about-card {
+    display: none;
     position: relative;
-    left: 19px;
-    top: 14rem;
+    left: 3rem;
+    // top: 14rem;
     width: 80%;
-    height: 80vh;
+    height: 60vh;
 
     .card {
         margin-top: 20px;
-        width: 15rem;
-        height: 10rem;
+        width: 20rem;
+        height: 15rem;
         background-image: url("../../assets/images/ceo.jpg");
         background-size: cover;
         background-repeat: no-repeat;
@@ -185,12 +281,12 @@ nav {
 
         .card-above {
             position: absolute;
-            width: 39%;
-            height: 35%;
+            width: 45%;
+            height: 60%;
             background-color: v.$primary-color;
-            top: 0.7rem;
-            left: 11rem;
-            font-size: 5px;
+            top: 1.5rem;
+            left: 15rem;
+            font-size: 10px;
             font-family: "Work Sans", sans-serif;
             color: white;
             font-weight: 150;
@@ -214,216 +310,188 @@ nav {
                 margin-top: 3px;
                 border: 1px solid white;
                 background-color: white;
-                color: black;
-                width: 4rem;
+                color: v.$primary-color;
+                width: 6rem;
                 padding: 2px 2px 2px 2px;
-                font-size: 5px;
+                font-size: 7px;
+                font-weight: 600;
             }
         }
     }
 }
 
-.service-container {
-    height: 65vh;
-    background-color: #F6F8F7;
-    display: flex;
-    // justify-content: center;
-    align-items: center;
-    flex-direction: column;
+.services {
+    background-color: #f6f8f7;
+    padding: 18px 18px 28px 18px;
 
-    h3 {
+    h2 {
+        font-size: 25px;
         text-align: center;
-        color: black;
-        padding-top: 10px;
-        padding-bottom: 10px;
     }
 
-    .service-inner-container {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: center;
+    .cards {
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
 
-
-
-        img {
-            height: 1.1rem;
+        .underline {
+            background-color: #e0e3eb;
+            height: 2px;
+            width: 15%;
+            border-radius: 5px;
         }
 
-        .White-box {
-            background-color: #F6F8F7;
-            width: 45%;
-            height: 40%;
-            margin-bottom: 10px;
-            text-align: center;
-            font-family: "Work Sans", sans-serif;
-            color: v.$primary-color;
-            font-size: 10px;
-            padding-top: 20px;
-        }
-
-        .blue-box {
-            background-color: v.$primary-color;
-            width: 45%;
-            height: 40%;
-            margin-bottom: 10px;
-            text-align: center;
-            font-family: "Work Sans", sans-serif;
-            color: #F6F8F7;
-            font-size: 10px;
-            padding-top: 20px;
-        }
-
-
-    }
-
-    @media (min-width: 480px) {
-        .reputation-container-boxes {
-            flex-direction: row;
-            justify-content: space-around;
-
-            .reputation-container-inner-boxes {
-                width: 30%;
-            }
-        }
-
-        .header h2 {
-            width: 60%;
-            font-size: 1.2rem;
-        }
-
-        .feature-project p {
-            padding: 0 40px;
-        }
-
-        .about-card .card-above {
-            width: 50%;
-            font-size: 6px;
-        }
-    }
-
-    @media (min-width: 768px) {
-        nav {
-            ul {
-                display: flex !important;
-                flex-direction: row;
-                position: static;
-                background-color: transparent;
-
-                li {
-                    font-size: small;
-                }
-            }
-
-            img:focus+ul {
-                display: none;
-            }
-
-            img[tabindex="0"] {
-                display: none;
-            }
-        }
-
-        .header h2 {
-            font-size: 1.5rem;
-        }
-
-        .feature-project {
-            width: 60%;
-            margin: 20px auto;
-
-            h4,
-            p {
-                font-size: small;
-            }
-        }
-
-        .about-card {
-            width: 90%;
-            left: 5%;
+        .card {
+            border-radius: 2px;
+            color: #2947a9;
+            padding: 15px 0px 15px 0px;
+            height: 200px;
+            background-color: white;
             display: flex;
-            justify-content: space-between;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+        }
 
-            .card {
-                width: 50%;
-                height: 15rem;
-            }
-
-            .card-above {
-                width: 45%;
-                height: 90%;
-                font-size: 8px;
-
-                h4 {
-                    font-size: 10px;
-                }
-
-                .button-down {
-                    font-size: 6px;
-                    width: 6rem;
-                }
-            }
+        .card2,
+        .card4,
+        .card6 {
+            background-color: #2947a9;
+            color: white;
         }
     }
+}
 
-
-    @media (min-width: 1024px) {
-        .header {
-            height: 60vh;
-
-            h2 {
-                font-size: 2rem;
-                width: 50%;
-                padding-top: 80px;
-            }
-        }
-
-        .feature-project {
-            width: 50%;
-
-            h4,
-            p {
-                font-size: medium;
-            }
-
-            .buttons {
-                font-size: small;
-                height: 1.5rem;
-            }
-        }
-
-        .reputation-container {
-            height: auto;
-
-            .reputation-container-boxes {
-                flex-direction: row;
-                justify-content: space-evenly;
-
-                .reputation-container-inner-boxes {
-                    width: 25%;
-                    font-size: small;
-                }
-            }
-        }
-
-        .about-card {
-            .card {
-                width: 60%;
-                height: 20rem;
-            }
-
-            .card-above {
-                width: 35%;
-                font-size: 10px;
-
-                h4 {
-                    font-size: 12px;
-                }
-
-                .button-down {
-                    font-size: 8px;
-                }
-            }
-        }
+@media screen and (min-width:540px) {
+    .hamburger {
+        display: none;
     }
+
+    nav ul {
+        display: flex;
+    }
+
+    .header {
+        height: 50vh;
+    }
+
+    .header .feature-project-in {
+        display: block;
+    }
+
+    .feature-project-out {
+        display: none;
+    }
+
+    .reputation-container {
+        height: 35vh;
+    }
+
+    .reputation-container .reputation-container-boxes {
+        flex-direction: row;
+        justify-content: space-evenly;
+
+    }
+
+    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+        width: 25%;
+        // margin:0.5rem 
+    }
+
+    .card-in .about-show {
+        display: none;
+    }
+
+    .about-card {
+        display: block;
+    }
+}
+
+@media screen and (min-width:768px) {
+    .header {
+        height: 60vh;
+    }
+
+    .header h2 {
+        font-size: 2rem;
+        width: 60%;
+    }
+
+    .reputation-container {
+        height: 35vh;
+    }
+
+    .reputation-container .reputation-container-boxes {
+        flex-direction: row;
+
+    }
+
+    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+        width: 25%;
+        font-size: small;
+    }
+
+    .about-card .card {
+        width: 34rem;
+    }
+
+    .about-card .card .card-above {
+        left: 25rem;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .header {
+        height: 70vh;
+    }
+
+    .header h2 {
+        font-size: 2rem;
+        width: 30%;
+        padding-left: 30px;
+    }
+
+    .reputation-container {
+        height: 35vh;
+    }
+
+    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+        width: 25;
+        font-size: small;
+    }
+
+    .about-card .card {
+        width: 45rem;
+    }
+
+    .about-card .card .card-above {
+        left: 35rem;
+    }
+}
+
+@media screen and (min-width:1092px) {
+    .header {
+        height: 100vh;
+    }
+
+    .reputation-container {
+        height: 35vh;
+    }
+
+    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+        width: 25%;
+        font-size: small;
+        // margin: ;
+    }
+
+    .about-card .card {
+        width: 49rem;
+    }
+
+    .about-card .card .card-above {
+        left: 40rem;
+    }
+
 }
