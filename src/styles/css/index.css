@@ -7,20 +7,43 @@
 
 nav {
   height: 40px;
+  width: 100%;
   background-color: rgba(0, 26, 255, 0.17);
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 nav .navbar {
   display: flex;
   align-items: center;
 }
+nav .navbar #icon {
+  padding-left: 10px;
+  height: 1rem;
+}
 nav .navbar img {
   height: 0.7rem;
-  padding-left: 10px;
+}
+nav img {
+  height: 2rem;
+}
+nav img:focus + ul {
+  display: block;
+  position: absolute;
+  left: 15rem;
+  top: 1.9rem;
+  width: 23%;
+  height: 20%;
+}
+nav img:focus + ul li {
+  padding-top: 0.3rem;
+}
+nav img:focus + ul {
+  background-color: rgba(0, 26, 255, 0.17);
+  color: black;
 }
 nav ul {
-  display: flex;
+  display: none;
   justify-content: space-around;
 }
 nav ul li {
@@ -38,23 +61,21 @@ nav ul li {
   background-repeat: no-repeat;
   background-position: center center;
   height: 40vh;
-  display: flex;
-  align-items: center;
 }
 .header h2 {
-  width: 55%;
+  width: 50%;
   padding-left: 10px;
   font-family: "Work Sans", sans-serif;
   font-style: normal;
   font-weight: 600;
+  padding-top: 40px;
 }
 .header .feature-project {
-  position: absolute;
-  top: 10.9rem;
-  left: 9rem;
+  align-self: flex-end;
+  margin: 11px 25px 0px 35px;
   background-color: #2947A9;
-  height: 10.5%;
-  width: 40%;
+  height: 30%;
+  width: 80%;
 }
 .header .feature-project h4 {
   color: white;
@@ -67,7 +88,8 @@ nav ul li {
   color: white;
   font-size: x-small;
   font-family: "Work Sans", sans-serif;
-  padding: 0px 3px 4px 9px;
+  text-align: center;
+  padding: 0px 60px 2px 60px;
 }
 .header .feature-project .buttons {
   display: flex;
@@ -86,12 +108,14 @@ nav ul li {
 .reputation-container h3 {
   text-align: center;
   font-family: "Work Sans", sans-serif;
-  font-weight: bold;
+  font-weight: 900px;
   padding: 15px 0px 15px 0px;
+  text-shadow: 1px 1px rgb(58, 58, 58);
 }
 .reputation-container .reputation-container-boxes {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
   font-family: "Work Sans", sans-serif;
   font-size: x-small;
 }
@@ -99,36 +123,213 @@ nav ul li {
   padding-bottom: 5px;
 }
 .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
-  width: 30%;
+  width: 45%;
   padding: 5px 5px 5px 5px;
   border: 1px solid grey;
-  margin-right: 6px;
+  margin-bottom: 16px;
 }
-.reputation-container .reputation-container-boxes .reputation-container-inner-boxes span {
-  font-size: large;
+.reputation-container .reputation-container-boxes .reputation-container-inner-boxes img {
+  height: 1.4rem;
 }
 
-.card {
+.about-card {
+  position: relative;
+  left: 19px;
+  top: 14rem;
+  width: 80%;
+  height: 80vh;
+}
+.about-card .card {
   margin-top: 20px;
-  width: 12rem;
-  height: 15rem;
+  width: 15rem;
+  height: 10rem;
   background-image: url("../../assets/images/ceo.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center center;
 }
-.card .card-above {
+.about-card .card .card-above {
   position: absolute;
-  width: 50%;
-  height: 25%;
+  width: 39%;
+  height: 35%;
   background-color: #2947A9;
-  top: 30rem;
-  left: 9rem;
-  font-size: x-small;
+  top: 0.7rem;
+  left: 11rem;
+  font-size: 5px;
+  font-family: "Work Sans", sans-serif;
+  color: white;
+  font-weight: 150;
 }
-.card .card-above h4 {
+.about-card .card .card-above h4 {
+  text-align: left;
+  padding: 15px 0px 15px 15px;
+  font-size: 7.5px;
+}
+.about-card .card .card-above .para {
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 10px;
+}
+.about-card .card .card-above .button-down {
+  text-align: left;
+  margin-left: 15px;
+  margin-top: 3px;
+  border: 1px solid white;
+  background-color: white;
+  color: black;
+  width: 4rem;
+  padding: 2px 2px 2px 2px;
+  font-size: 5px;
+}
+
+.service-container {
+  height: 65vh;
+  background-color: #F6F8F7;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.service-container h3 {
   text-align: center;
-  padding-top: 5px;
+  color: black;
+  padding-top: 10px;
+}
+.service-container .service-inner-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.service-container .service-inner-container img {
+  height: 1.1rem;
+}
+.service-container .service-inner-container .White-box {
+  background-color: #F6F8F7;
+  width: 50%;
+  height: 50%;
+  margin-bottom: 10px;
+}
+.service-container .service-inner-container .blue-box {
+  background-color: #2947A9;
+  width: 50%;
+  height: 50%;
+  margin-bottom: 10px;
+}
+@media (min-width: 480px) {
+  .service-container .reputation-container-boxes {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  .service-container .reputation-container-boxes .reputation-container-inner-boxes {
+    width: 30%;
+  }
+  .service-container .header h2 {
+    width: 60%;
+    font-size: 1.2rem;
+  }
+  .service-container .feature-project p {
+    padding: 0 40px;
+  }
+  .service-container .about-card .card-above {
+    width: 50%;
+    font-size: 6px;
+  }
+}
+@media (min-width: 768px) {
+  .service-container nav ul {
+    display: flex !important;
+    flex-direction: row;
+    position: static;
+    background-color: transparent;
+  }
+  .service-container nav ul li {
+    font-size: small;
+  }
+  .service-container nav img:focus + ul {
+    display: none;
+  }
+  .service-container nav img[tabindex="0"] {
+    display: none;
+  }
+  .service-container .header h2 {
+    font-size: 1.5rem;
+  }
+  .service-container .feature-project {
+    width: 60%;
+    margin: 20px auto;
+  }
+  .service-container .feature-project h4,
+  .service-container .feature-project p {
+    font-size: small;
+  }
+  .service-container .about-card {
+    width: 90%;
+    left: 5%;
+    display: flex;
+    justify-content: space-between;
+  }
+  .service-container .about-card .card {
+    width: 50%;
+    height: 15rem;
+  }
+  .service-container .about-card .card-above {
+    width: 45%;
+    height: 90%;
+    font-size: 8px;
+  }
+  .service-container .about-card .card-above h4 {
+    font-size: 10px;
+  }
+  .service-container .about-card .card-above .button-down {
+    font-size: 6px;
+    width: 6rem;
+  }
+}
+@media (min-width: 1024px) {
+  .service-container .header {
+    height: 60vh;
+  }
+  .service-container .header h2 {
+    font-size: 2rem;
+    width: 50%;
+    padding-top: 80px;
+  }
+  .service-container .feature-project {
+    width: 50%;
+  }
+  .service-container .feature-project h4,
+  .service-container .feature-project p {
+    font-size: medium;
+  }
+  .service-container .feature-project .buttons {
+    font-size: small;
+    height: 1.5rem;
+  }
+  .service-container .reputation-container {
+    height: auto;
+  }
+  .service-container .reputation-container .reputation-container-boxes {
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+  .service-container .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+    width: 25%;
+    font-size: small;
+  }
+  .service-container .about-card .card {
+    width: 60%;
+    height: 20rem;
+  }
+  .service-container .about-card .card-above {
+    width: 35%;
+    font-size: 10px;
+  }
+  .service-container .about-card .card-above h4 {
+    font-size: 12px;
+  }
+  .service-container .about-card .card-above .button-down {
+    font-size: 8px;
+  }
 }
 
 /*# sourceMappingURL=index.css.map */
