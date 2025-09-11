@@ -193,6 +193,7 @@ nav ul li {
   text-align: center;
   color: black;
   padding-top: 10px;
+  padding-bottom: 10px;
 }
 .service-container .service-inner-container {
   display: flex;
@@ -205,15 +206,25 @@ nav ul li {
 }
 .service-container .service-inner-container .White-box {
   background-color: #F6F8F7;
-  width: 50%;
-  height: 50%;
+  width: 45%;
+  height: 40%;
   margin-bottom: 10px;
+  text-align: center;
+  font-family: "Work Sans", sans-serif;
+  color: #2947A9;
+  font-size: 10px;
+  padding-top: 20px;
 }
 .service-container .service-inner-container .blue-box {
   background-color: #2947A9;
-  width: 50%;
-  height: 50%;
+  width: 45%;
+  height: 40%;
   margin-bottom: 10px;
+  text-align: center;
+  font-family: "Work Sans", sans-serif;
+  color: #F6F8F7;
+  font-size: 10px;
+  padding-top: 20px;
 }
 @media (min-width: 480px) {
   .service-container .reputation-container-boxes {

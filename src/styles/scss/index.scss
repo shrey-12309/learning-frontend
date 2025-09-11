@@ -235,6 +235,7 @@ nav {
         text-align: center;
         color: black;
         padding-top: 10px;
+        padding-bottom: 10px;
     }
 
     .service-inner-container {
@@ -251,16 +252,26 @@ nav {
 
         .White-box {
             background-color: #F6F8F7;
-            width: 50%;
-            height: 50%;
+            width: 45%;
+            height: 40%;
             margin-bottom: 10px;
+            text-align: center;
+            font-family: "Work Sans", sans-serif;
+            color: v.$primary-color;
+            font-size: 10px;
+            padding-top: 20px;
         }
 
         .blue-box {
             background-color: v.$primary-color;
-            width: 50%;
-            height: 50%;
+            width: 45%;
+            height: 40%;
             margin-bottom: 10px;
+            text-align: center;
+            font-family: "Work Sans", sans-serif;
+            color: #F6F8F7;
+            font-size: 10px;
+            padding-top: 20px;
         }
 
 
