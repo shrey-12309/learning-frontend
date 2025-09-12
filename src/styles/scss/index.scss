@@ -228,9 +228,9 @@ nav {
         display: block;
         width: 80%;
         margin-bottom: 2rem;
-        height: 35%;
+        height: 35vh;
         background-color: v.$primary-color;
-        font-size: 5px;
+        font-size: 10px;
         font-family: "Work Sans", sans-serif;
         color: white;
         font-weight: 150;
@@ -238,7 +238,7 @@ nav {
         h4 {
             text-align: left;
             padding: 15px 0px 15px 15px;
-            font-size: 7.5px;
+            font-size: 14px;
 
         }
 
@@ -251,13 +251,13 @@ nav {
         .button-down {
             text-align: left;
             margin-left: 15px;
-            margin-top: 3px;
+            margin-top: 6px;
             border: 1px solid white;
             background-color: white;
             color: black;
-            width: 4rem;
+            width: 6rem;
             padding: 2px 2px 2px 2px;
-            font-size: 5px;
+            font-size: 8px;
         }
     }
 }
@@ -364,6 +364,137 @@ nav {
     }
 }
 
+.expconsult {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../assets/images/bg-lower.jpg");
+    // filter: brightness(0.5);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 20vh;
+    display: flex;
+    // flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 0.3rem;
+
+
+
+    .left-consult {
+        font-family: "Work Sans", sans-serif;
+        color: white;
+
+        h4 {
+            font-size: 10px;
+        }
+
+        span {
+            font-size: 8px;
+        }
+    }
+
+    .right-consult {
+        font-family: "Work Sans", sans-serif;
+        color: white;
+        border: 1px solid white;
+        font-size: 7px;
+        height: 20%;
+        padding: 4px 2px 4px 2px;
+        font-weight: 500px;
+    }
+}
+
+.info {
+    height: 60vh;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    // align-items: center;
+    padding-top: 30px;
+    font-family: "Work Sans", sans-serif;
+    color: black;
+
+    .info-type {
+        width: 95%;
+        text-align: center;
+
+        h4 {
+            padding-bottom: 7px;
+        }
+
+        p {
+            font-size: 10px;
+            padding-bottom: 7px;
+        }
+
+        .enter-info {
+            display: flex;
+            justify-content: space-evenly;
+
+            input {
+                margin-bottom: 9px;
+                font-size: 10px;
+                padding: 4px;
+            }
+        }
+
+        .enter-msg {
+            textarea {
+                padding: 4px;
+                font-family: "Work Sans", sans-serif;
+                font-size: 10px;
+            }
+
+            p {
+                font-family: "Work Sans", sans-serif;
+                font-size: 8px;
+                margin-right: 9.6rem;
+            }
+        }
+
+        button {
+            background-color: v.$primary-color;
+            font-family: "Work Sans", sans-serif;
+            font-size: 10px;
+            color: white;
+            padding: 4px 25px;
+        }
+    }
+}
+
+footer {
+    .footer-head {
+        display: flex;
+        justify-content: space-evenly;
+
+        .footer-left {
+            font-family: "Work Sans", sans-serif;
+            font-size: 10px;
+        }
+    }
+
+    .footer-low {
+        font-family: "Work Sans", sans-serif;
+        color: white;
+        background-color: v.$primary-color;
+        font-size: 8px;
+        height: 1.5rem;
+        font-weight: 300;
+        padding: 6px 24px;
+        width: 100%;
+    }
+
+    .footer-right {
+        .emoticons {
+            display: flex;
+            justify-content: space-around;
+
+            img {
+                height: 1.2rem;
+            }
+        }
+    }
+}
+
 @media screen and (min-width:540px) {
     .hamburger {
         display: none;
@@ -407,91 +538,283 @@ nav {
     .about-card {
         display: block;
     }
-}
 
-@media screen and (min-width:768px) {
-    .header {
-        height: 60vh;
+    .expconsult .left-consult {
+        margin-right: 3.5rem;
     }
 
-    .header h2 {
-        font-size: 2rem;
-        width: 60%;
+    .expconsult .left-consult h4 {
+        font-size: 15px;
     }
 
-    .reputation-container {
-        height: 35vh;
+    .expconsult .left-consult span {
+        font-size: 10px;
     }
 
-    .reputation-container .reputation-container-boxes {
-        flex-direction: row;
+    .expconsult .right-consult {
+        font-size: 9px;
+    }
+
+    .info .info-type {
+        h4 {
+            font-size: 19px;
+        }
+
+        p {
+            font-size: 14px;
+            font-weight: 300;
+        }
+
+        .enter-msg {
+            textarea {
+                width: 64%;
+            }
+
+            p {
+                margin-right: 14rem;
+            }
+        }
+    }
+
+    @media screen and (min-width:768px) {
+        .header {
+            height: 60vh;
+        }
+
+        .header h2 {
+            font-size: 2rem;
+            width: 60%;
+        }
+
+        .reputation-container {
+            height: 35vh;
+        }
+
+        .reputation-container .reputation-container-boxes {
+            flex-direction: row;
+
+        }
+
+        .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+            width: 25%;
+            font-size: small;
+        }
+
+        .about-card .card {
+            width: 34rem;
+        }
+
+        .about-card .card .card-above {
+            left: 25rem;
+        }
+
+        .services .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr) !important;
+            gap: 16px;
+        }
+
+        .expconsult .left-consult {
+            margin-right: 11rem;
+        }
+
+        .expconsult .left-consult h4 {
+            font-size: 18px;
+        }
+
+        .expconsult .left-consult span {
+            font-size: 12px;
+        }
+
+        .expconsult .right-consult {
+            font-size: 11px;
+        }
+
+        .info .info-type {
+
+            .enter-info {
+                input {
+                    font-size: 15px;
+                }
+            }
+
+            .enter-msg {
+                p {
+                    margin-right: 23rem;
+                }
+            }
+        }
+    }
+
+    @media screen and (min-width:1024px) {
+        .header {
+            height: 70vh;
+        }
+
+        .header h2 {
+            font-size: 2rem;
+            width: 30%;
+            padding-left: 30px;
+        }
+
+        .reputation-container {
+            height: 35vh;
+        }
+
+        .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+            width: 25;
+            font-size: small;
+        }
+
+        .about-card .card {
+            width: 45rem;
+            height: 60vh;
+        }
+
+        .about-card .card .card-above {
+            height: 45vh;
+
+            h4 {
+                font-size: 21px;
+            }
+
+            .button-down {
+                font-size: 14px;
+                width: 40%;
+            }
+
+            left: 35rem;
+
+            .para {
+                font-size: 15px;
+            }
+        }
+
+        .services .cards {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .expconsult .left-consult {
+            margin-right: 11rem;
+        }
+
+        .expconsult .left-consult h4 {
+            font-size: 22px;
+        }
+
+        .expconsult .left-consult span {
+            font-size: 17px;
+        }
+
+        .expconsult .right-consult {
+            font-size: 14px;
+            padding: 1px 3px;
+        }
+
+        .info .info-type {
+
+            .enter-info {
+                input {
+                    font-size: 20px;
+                    padding: 6px;
+                }
+            }
+
+            .enter-msg {
+                p {
+                    margin-right: 32.9rem;
+                }
+            }
+        }
 
     }
 
-    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
-        width: 25%;
-        font-size: small;
-    }
+    @media screen and (min-width:1092px) {
+        .header {
+            height: 100vh;
+        }
 
-    .about-card .card {
-        width: 34rem;
-    }
+        .reputation-container {
+            height: 35vh;
+        }
 
-    .about-card .card .card-above {
-        left: 25rem;
-    }
-}
+        .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
+            width: 25%;
+            font-size: small;
+            // margin: ;
+        }
 
-@media screen and (min-width:1024px) {
-    .header {
-        height: 70vh;
-    }
+        .about-card .card {
+            width: 49rem;
+            height: 70vh;
+        }
 
-    .header h2 {
-        font-size: 2rem;
-        width: 30%;
-        padding-left: 30px;
-    }
 
-    .reputation-container {
-        height: 35vh;
-    }
+        .about-card .card .card-above {
+            height: 58vh;
 
-    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
-        width: 25;
-        font-size: small;
-    }
+            h4 {
+                font-size: 25px;
+            }
 
-    .about-card .card {
-        width: 45rem;
-    }
+            .button-down {
+                font-size: 15px;
+                width: 40%;
+            }
 
-    .about-card .card .card-above {
-        left: 35rem;
-    }
-}
+            left: 38rem;
 
-@media screen and (min-width:1092px) {
-    .header {
-        height: 100vh;
-    }
+            .para {
+                font-size: 18px;
+                padding-bottom: 0.9rem;
+            }
+        }
 
-    .reputation-container {
-        height: 35vh;
-    }
 
-    .reputation-container .reputation-container-boxes .reputation-container-inner-boxes {
-        width: 25%;
-        font-size: small;
-        // margin: ;
-    }
+        .services .cards {
+            grid-template-columns: repeat(3, 2fr);
+        }
 
-    .about-card .card {
-        width: 49rem;
-    }
+        .expconsult {
+            height: 30vh;
+        }
 
-    .about-card .card .card-above {
-        left: 40rem;
-    }
+        .expconsult .left-consult {
+            margin-right: 12rem;
+        }
 
+        .expconsult .left-consult h4 {
+            font-size: 25px;
+        }
+
+        .expconsult .left-consult span {
+            font-size: 20px;
+        }
+
+        .expconsult .right-consult {
+            font-size: 19px;
+            padding: 1px 3px;
+            width: 20%;
+        }
+
+        .info .info-type {
+
+            .enter-info {
+                input {
+                    font-size: 19px;
+                    padding: 6px;
+                }
+            }
+
+            .enter-msg {
+                #message {
+                    width: 60.9%;
+                }
+
+                p {
+                    margin-right: 33.5rem;
+                }
+            }
+        }
+    }
 }

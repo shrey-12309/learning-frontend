@@ -180,9 +180,9 @@ nav ul li {
   display: block;
   width: 80%;
   margin-bottom: 2rem;
-  height: 35%;
+  height: 35vh;
   background-color: #2947A9;
-  font-size: 5px;
+  font-size: 10px;
   font-family: "Work Sans", sans-serif;
   color: white;
   font-weight: 150;
@@ -190,7 +190,7 @@ nav ul li {
 .card-in .about-show h4 {
   text-align: left;
   padding: 15px 0px 15px 15px;
-  font-size: 7.5px;
+  font-size: 14px;
 }
 .card-in .about-show .para {
   padding-bottom: 8px;
@@ -200,13 +200,13 @@ nav ul li {
 .card-in .about-show .button-down {
   text-align: left;
   margin-left: 15px;
-  margin-top: 3px;
+  margin-top: 6px;
   border: 1px solid white;
   background-color: white;
   color: black;
-  width: 4rem;
+  width: 6rem;
   padding: 2px 2px 2px 2px;
-  font-size: 5px;
+  font-size: 8px;
 }
 
 .about-card {
@@ -299,6 +299,110 @@ nav ul li {
   color: white;
 }
 
+.expconsult {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../assets/images/bg-lower.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 0.3rem;
+}
+.expconsult .left-consult {
+  font-family: "Work Sans", sans-serif;
+  color: white;
+}
+.expconsult .left-consult h4 {
+  font-size: 10px;
+}
+.expconsult .left-consult span {
+  font-size: 8px;
+}
+.expconsult .right-consult {
+  font-family: "Work Sans", sans-serif;
+  color: white;
+  border: 1px solid white;
+  font-size: 7px;
+  height: 20%;
+  padding: 4px 2px 4px 2px;
+  font-weight: 500px;
+}
+
+.info {
+  height: 60vh;
+  background-color: #f1f1f1;
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+  font-family: "Work Sans", sans-serif;
+  color: black;
+}
+.info .info-type {
+  width: 95%;
+  text-align: center;
+}
+.info .info-type h4 {
+  padding-bottom: 7px;
+}
+.info .info-type p {
+  font-size: 10px;
+  padding-bottom: 7px;
+}
+.info .info-type .enter-info {
+  display: flex;
+  justify-content: space-evenly;
+}
+.info .info-type .enter-info input {
+  margin-bottom: 9px;
+  font-size: 10px;
+  padding: 4px;
+}
+.info .info-type .enter-msg textarea {
+  padding: 4px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 10px;
+}
+.info .info-type .enter-msg p {
+  font-family: "Work Sans", sans-serif;
+  font-size: 8px;
+  margin-right: 9.6rem;
+}
+.info .info-type button {
+  background-color: #2947A9;
+  font-family: "Work Sans", sans-serif;
+  font-size: 10px;
+  color: white;
+  padding: 4px 25px;
+}
+
+footer .footer-head {
+  display: flex;
+  justify-content: space-evenly;
+}
+footer .footer-head .footer-left {
+  font-family: "Work Sans", sans-serif;
+  font-size: 10px;
+}
+footer .footer-low {
+  font-family: "Work Sans", sans-serif;
+  color: white;
+  background-color: #2947A9;
+  font-size: 8px;
+  height: 1.5rem;
+  font-weight: 300;
+  padding: 6px 24px;
+  width: 100%;
+}
+footer .footer-right .emoticons {
+  display: flex;
+  justify-content: space-around;
+}
+footer .footer-right .emoticons img {
+  height: 1.2rem;
+}
+
 @media screen and (min-width: 540px) {
   .hamburger {
     display: none;
@@ -331,8 +435,33 @@ nav ul li {
   .about-card {
     display: block;
   }
+  .expconsult .left-consult {
+    margin-right: 3.5rem;
+  }
+  .expconsult .left-consult h4 {
+    font-size: 15px;
+  }
+  .expconsult .left-consult span {
+    font-size: 10px;
+  }
+  .expconsult .right-consult {
+    font-size: 9px;
+  }
+  .info .info-type h4 {
+    font-size: 19px;
+  }
+  .info .info-type p {
+    font-size: 14px;
+    font-weight: 300;
+  }
+  .info .info-type .enter-msg textarea {
+    width: 64%;
+  }
+  .info .info-type .enter-msg p {
+    margin-right: 14rem;
+  }
 }
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 540px) and (min-width: 768px) {
   .header {
     height: 60vh;
   }
@@ -356,8 +485,31 @@ nav ul li {
   .about-card .card .card-above {
     left: 25rem;
   }
+  .services .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 16px;
+  }
+  .expconsult .left-consult {
+    margin-right: 11rem;
+  }
+  .expconsult .left-consult h4 {
+    font-size: 18px;
+  }
+  .expconsult .left-consult span {
+    font-size: 12px;
+  }
+  .expconsult .right-consult {
+    font-size: 11px;
+  }
+  .info .info-type .enter-info input {
+    font-size: 15px;
+  }
+  .info .info-type .enter-msg p {
+    margin-right: 23rem;
+  }
 }
-@media screen and (min-width: 1024px) {
+@media screen and (min-width: 540px) and (min-width: 1024px) {
   .header {
     height: 70vh;
   }
@@ -375,12 +527,49 @@ nav ul li {
   }
   .about-card .card {
     width: 45rem;
+    height: 60vh;
+  }
+  .about-card .card .card-above {
+    height: 45vh;
+  }
+  .about-card .card .card-above h4 {
+    font-size: 21px;
+  }
+  .about-card .card .card-above .button-down {
+    font-size: 14px;
+    width: 40%;
   }
   .about-card .card .card-above {
     left: 35rem;
   }
+  .about-card .card .card-above .para {
+    font-size: 15px;
+  }
+  .services .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .expconsult .left-consult {
+    margin-right: 11rem;
+  }
+  .expconsult .left-consult h4 {
+    font-size: 22px;
+  }
+  .expconsult .left-consult span {
+    font-size: 17px;
+  }
+  .expconsult .right-consult {
+    font-size: 14px;
+    padding: 1px 3px;
+  }
+  .info .info-type .enter-info input {
+    font-size: 20px;
+    padding: 6px;
+  }
+  .info .info-type .enter-msg p {
+    margin-right: 32.9rem;
+  }
 }
-@media screen and (min-width: 1092px) {
+@media screen and (min-width: 540px) and (min-width: 1092px) {
   .header {
     height: 100vh;
   }
@@ -393,9 +582,54 @@ nav ul li {
   }
   .about-card .card {
     width: 49rem;
+    height: 70vh;
   }
   .about-card .card .card-above {
-    left: 40rem;
+    height: 58vh;
+  }
+  .about-card .card .card-above h4 {
+    font-size: 25px;
+  }
+  .about-card .card .card-above .button-down {
+    font-size: 15px;
+    width: 40%;
+  }
+  .about-card .card .card-above {
+    left: 38rem;
+  }
+  .about-card .card .card-above .para {
+    font-size: 18px;
+    padding-bottom: 0.9rem;
+  }
+  .services .cards {
+    grid-template-columns: repeat(3, 2fr);
+  }
+  .expconsult {
+    height: 30vh;
+  }
+  .expconsult .left-consult {
+    margin-right: 12rem;
+  }
+  .expconsult .left-consult h4 {
+    font-size: 25px;
+  }
+  .expconsult .left-consult span {
+    font-size: 20px;
+  }
+  .expconsult .right-consult {
+    font-size: 19px;
+    padding: 1px 3px;
+    width: 20%;
+  }
+  .info .info-type .enter-info input {
+    font-size: 19px;
+    padding: 6px;
+  }
+  .info .info-type .enter-msg #message {
+    width: 60.9%;
+  }
+  .info .info-type .enter-msg p {
+    margin-right: 33.5rem;
   }
 }
 
